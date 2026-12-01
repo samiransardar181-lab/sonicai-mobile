@@ -4,6 +4,7 @@
     "slug": "sonicai-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
+    "newArchEnabled": false,
     "icon": "./assets/file_000000007fb48211934d05565088bed3.png",
     "userInterfaceStyle": "dark",
     "plugins": [
@@ -32,3 +33,4 @@
     }
   }
 }
+
